@@ -1,0 +1,155 @@
+#program
+'''price=float(input("enter price"))
+quanity=int(input("enter quanity"))
+discount=int(input("enter discount"))
+
+total=price*quanity
+dis=total*discount//100
+fiprice=total-dis
+print(fiprice)
+'''
+
+#time cal
+
+a=int(input("enter"))
+
+hours = a//3600
+m=(a%3600)//60
+sec= a%60
+
+print(hours)
+print(m)
+print(sec)
+
+#compare
+
+a=int(input("enter your mark"))
+if a>50:
+      print("pass")
+elif a>90:
+      print("dis")
+else:
+      print("fail")
+
+# logical
+
+username = input("Enter username")
+password = input("Enter password")
+
+if username == "admin" and password == "1234":
+    print("Login successful")
+else:
+    print("Invalid username or password")
+
+
+#or logical
+
+mark=int(input("Enter your mark"))
+medal=(int(input("no. od medal"))
+
+high_mark= mark >= 90
+two_medal= medal >=2
+
+eligble= high_mark or two_medal
+
+print("mark:",high_mark)
+print("medal:",two_medal)
+print("free college fees",eligble)
+print("not eligible")
+
+
+#assigement
+
+bal=int(input("enter your amt"))
+deposit=int(input("enter deposit amt"))
+
+bal+=deposit
+print("after deposit",bal)
+withdraw=int(input("enter a withdraw amt"))
+bal-=withdraw
+print("after withdraw",bal)
+
+
+#bitwise
+
+a=int(input("enter a no."))
+b=int(input("enter a no."))
+print(bin(a))
+print(bin(b))
+
+print("and",a&b)
+print("or",a|b)
+print("Xor",a^b)
+print("left shift",a<<2)
+print("right shift",a>>2)
+
+
+#precodence
+
+a=[10,20,30]
+b=[10,20,30]
+
+print("equal values:",a==b)
+print("same object",a is b)
+print("different objects:",a is not b)
+
+
+#membership
+
+marks=[78,85,92,67]
+
+print(85 in marks)
+print(100 in marks)
+print(100 not in marks)
+
+
+#program
+m=85
+print(("fail","pass")[m>=50])
+
+#max num
+a=9
+b=1
+print((b,a)[a>b])
+
+#no. of digits
+c=int(input("enter a num:"))
+print(("two digits","not a two digits")[c<=10]and[c>=99])
+
+
+#leep year
+year=int(input("enter year"))
+print("leep year", year //4 or year//400 and year%100!=0)
+
+
+#p1
+
+a=int(input("enter a num"))
+lowlimit=int(input())
+highlimit=int(input())
+print("yes", a>= lowlimit and a<=highlimit)
+
+#p2
+
+a=int(input("enter a no."))
+b=int(input("enter a no."))
+print(bin(a))
+print(bin(b))
+
+print("and",a&b)
+print("or",a|b)
+print("Xor",a^b)
+
+#p3
+a=int(input("enter a no."))
+b=int(input("enter a no."))
+print("add",a+b)
+print("sub",a-b)
+print("div",a/b)
+print("mod",a%b)
+print("floor div",a//b)
+print("exp",a^b)
+
+#p4
+a=int(input("enter a no."))
+b=int(input("enter a no."))
