@@ -1,0 +1,248 @@
+#p2
+'''
+mark=int(input())
+mark1=int(input())
+avg=(mark+mark1)/2
+print("scholarship avb",mark>=80 and mark1<=80 and avg>=85)
+'''
+
+#p3
+'''
+bill=int(input())
+
+if bill>10000:
+    discount=bill*0.20
+elif bill>5000:
+    discount=bill*0.10
+elif bill>2000:
+    discount=bill*0.02
+else: discount=0
+
+filamt=bill-discount
+print(filamt)
+'''
+#p4
+"""
+units=int(input())
+
+if units<=100:
+    bill= units*2
+elif units<=200:
+    bill= units*3
+else:
+    bill=(100*2)+(200*3)+(units-200)*5
+    print(bill)
+"""
+#p5
+"""
+username=input("enter ur username")
+password=input("enter ur password")
+enter_username="loki"
+enter_password="1234"
+
+username_crt= enter_username == username
+password_crt= enter_password == password
+
+login_succes=username_crt and password_crt
+print("username crt",username_crt)
+print("password crt",password_crt)
+print("login succes",login_succes)
+"""
+#p6
+"""
+a=int(input("enter"))
+
+hours = a//3600
+m=(a%3600)//60
+sec= a%60
+
+print(hours)
+print(m)
+print(sec)"""
+
+#p6
+"""
+exp=int(input())
+per=int(input())
+attendance=int(input())
+
+hexp=exp>5
+hper=per>8
+hattendance=attendance>=90
+
+bonus= hexp or hper or hattendance
+print("exp",hexp)
+print("per",hper)
+print("attendance",hattendance)
+"""
+#if conditional sta
+'''
+pre= float(input())
+if pre>=70:
+    print("cleared")
+print("pros finished")
+'''
+
+#p2 google storage
+'''
+storage=int(input())
+if storage>=80:
+    print("alert")
+''' 
+#hotel
+"""bal=int(input())
+bill=int(input())
+if bill<=bal:
+    print("avb bal")
+else:
+    print("no bal")
+"""
+#password length
+'''
+pas=input()
+a=len(pas)
+if a>8:
+    print("good pass")
+else:
+    print("provide good pass")
+'''
+#accuracy
+"""
+acc=int(input())
+if acc>=90:
+    print("outsatnd")
+elif acc>=80:
+    print("good")
+elif acc>=70:
+    print("avg")
+else:
+    print("improve")
+"""
+#consert program
+"""
+cat=int(input())
+if cat==18000:
+    print("pre ticket")
+elif cat==10000:
+    print("dia ticket")
+elif cat==7500:
+    print("plat ticket")
+elif cat==5000:
+    print("gold ticket")
+elif cat==2000:
+    print("silver ticket")
+else :
+    print("free ticket")
+"""
+#nested if
+"""
+username=input()
+pas=input()
+if(username == "student") :
+    if (pas == "abc"):
+        print("login succes")
+    
+        
+    else:
+        print("wrong pass")
+
+else:
+    print("wrong username")
+"""
+
+#sem exam
+"""
+idcard=input()
+hall_ticket=input()
+att=input()
+if(idcard == "yes" and hall_ticket == "yes" and att>=75):
+    print("exam attend")
+else:
+    print("exam no attend")
+"""
+#truthy of falsy
+"""
+val="0"
+if val:
+    print("chekes")
+else:
+    print("enter vslue")
+"""
+
+#match case
+"""
+a= input()
+match a:
+    case "home":
+        print("opening home screen")
+    case "profile":
+        print("opening profile")
+    case "reels":
+        print("opeing screen")
+    case _:
+        print("exit")
+"""
+#2p
+"""
+p=input()
+match p:
+    case "critical":
+        print("critical stage")
+    case "high ":
+              print("high stage")
+    case "normal":
+              print("normal stage")
+    case "genral":
+              print("gernal stage")
+    case _:
+              print("enter correct")
+"""
+
+#p15
+"""
+age = int(input("Enter age "))
+
+if age < 18:
+    print("Not eligible")
+
+elif age <= 30:
+    print("Eligible")
+    print("Premium = ₹5000")
+
+elif age <= 45:
+    print("Eligible")
+    print("Premium = ₹7000")
+
+elif age <= 60:
+    print("Eligible")
+    print("Premium = ₹10000")
+
+else:
+    print("Not eligible ")
+   """ 
+
+#p14
+"""
+hours = int(input("Enter hours: "))
+
+if hours <= 2:
+    fee = hours*30
+
+elif hours <= 5:
+    fee =(2 * 30)+(hours - 2)*50
+
+else:
+    fee =(2 * 30)+(3 * 50)+(hours - 5)*40
+
+print("Total parking fee= ", fee)
+"""
+#p13
+
+plan=int(input())
+
+if plan==1:
+    print("₹199 – 1 GB per day for 28 days")
+elif plan==2:
+    print("299 – 2 GB per day for 28 days")
+else:
+    print(" ₹499 – 3 GB per day for 56 days")
