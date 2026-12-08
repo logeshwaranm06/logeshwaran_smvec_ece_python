@@ -1,0 +1,195 @@
+#traffic signal system
+"""
+signal=input()
+if(signal=="red"):
+    print("STOP")
+elif(signal=="Yellow"):
+    print("get ready")
+elif(signal=="green"):
+    print("goo")
+else:
+    print("invalid signal")
+"""
+#restaurant food
+"""
+item=input()
+
+match item:
+    case "pizza":
+        print("price 250")
+    case "burger":
+        print("price 120")
+    case "sandwich":
+        print("price 100")
+    case "pasta":
+        print("180")
+"""
+#electricity
+"""
+e=int(input())
+
+if (e<=100):
+    print("low comp")
+elif (100<=e>=300):
+    print("normal comp ")
+elif (301<=e>=500):
+    print("high comp")
+else:
+    print("excessive comp")
+"""
+
+#atm pin
+"""
+pin=int(input())
+crt=1235
+if (999<pin<=9999):
+    print("cts")
+    if (pin == crt):
+        print("acces grarantee")
+    elif(pin!=crt):
+        print("incorrret pin")
+else:
+    print("invalid")
+"""
+
+#student
+"""
+m1=int(input())
+m2=int(input())
+m3=int(input())
+
+if(m1>=60 and m2>=50 and m3>=50):
+    total= m1+m2+m3
+    print("cont")
+    if(total>=180):
+        print("addimistion")
+    elif(total<180):
+        print("not add")
+else:
+    print("invalid mark")
+"""
+
+#looping
+"""
+for i in range(11,0,-1):
+    print(i)
+
+i=-1
+while(i<=10):
+    print(i)
+    i+=1
+"""
+
+#mul of 2
+"""
+i=2
+while i<=200:
+    print(i)
+    i+=2
+"""
+#revese a num
+"""
+n=int(input())
+rev=0
+while n>0:
+    digit=n%10
+    rev =rev*10+digit
+    n//=10
+print(rev)
+"""
+#factorial
+"""
+n=int(input())
+fact=1
+for i in range(1,n+1):
+    fact*=i
+print(fact)
+"""
+
+#5 table
+"""
+n=5
+i=int(input())
+for i in range(1,11):
+    n=n*i
+    print(n,"x",i,"=",n*i)
+"""
+
+#fibanoces series
+"""
+n=7
+a=0
+b=1
+for i in range (n):
+    print(a,end=" ")
+    c=a+b
+    a=b
+    b=c
+"""
+#prime num
+"""
+n=int(input())
+is_prime=True
+if n<2:
+    is_prime =False
+else:
+    for i  in range(2,n):
+        if n%i==0:
+            is_prime=False
+        break
+if is_prime:
+    print("prime")
+else:
+    print("not prime")
+"""    
+#perfect num
+"""
+n=int(input())
+fact=1
+sum=0
+for i in range (1,):
+    if (n%i)==0:
+        sum
+if sum==n:
+    print("perfect num")
+else:
+    print("inperfect num")
+   """
+
+# count digits
+"""
+n=int(input())
+count=0
+if n==0:
+    count=1
+else:
+    while n>0:
+
+
+0jt55567        count+=1
+        n//=10
+print(count)
+"""
+#vowels in string
+"""
+n = input()
+a = 0
+
+for i in n:
+    if i in "aeiouAEIOU":
+        a += 1
+print(a)
+"""
+#
+n=int(input())
+result=0
+place=1
+
+while n>0:
+    digit = n%10
+
+    if digit != 0:
+        result=digit*place+result
+        place*=10
+    n//=10
+print(result)

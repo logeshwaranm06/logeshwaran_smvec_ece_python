@@ -1,0 +1,121 @@
+"""
+name=" kumar "
+age=21
+print("my neme is {} and my age is {}".format(name,age))
+"""
+
+#vowals
+"""
+s=input()
+a=0
+b=0
+for i in s:
+    if i in "AEIOUaeiou":
+        a=a+1
+    else:
+        b=b+1
+print(s)
+print(b)
+print(a)
+"""
+
+#repetaing first word
+"""
+s = input("Enter a string: ")
+
+for i in s:
+    if s.count(i) == 1:
+        print(i)
+         break
+"""
+#remove repted word
+"""
+a=input()
+r=""
+for i in a:
++-    if i not in r:
+        r=r+i
+print(r)
+"""
+#toggle a word
+"""
+a=input()
+r=""
+for i in a:
+    if i.isupper():
+        r=r+i.lower()
+    else:
+        r=r+i.upper()
+print(r)
+"""
+#
+"""
+a=input()
+w=a.split()
+r=" "
+for word in w:
+    r+=word[0].upper() + "."
+print(r[:-1])
+"""
+
+#revease each word
+"""
+s = input()
+
+words = s.split()
+
+for i in words:
+    print(i[::-1], end=" ")
+"""
+#longest value
+"""
+
+s = input()
+
+words = s.split()
+
+longest = ""
+
+for i in words:
+    if len(i) > len(longest):
+        longest = i
+
+print(longest)
+"""
+#first reapting cha
+"""
+s = input()
+
+for i in s:
+    if s.count(i) != 1:
+        print(i)
+        break
+"""
+#mod frequent char
+"""
+s = input()
+for i in s:
+    if s.count(i) > 1:
+        print(i)
+        break
+"""
+#K using *
+"""
+for i in range(7):
+    for j in range(7):
+        if j==0 or (i+j==6 and i<3)or (i-j ==0 and i>=3):
+            print("*",end="")
+        else:
+            print(" ",end="")
+    print()
+"""
+
+CHECK ROTATION STRING
+
+s1 = input("Enter first string: ")
+s2 = input("Enter second string: ")
+
+if len(s1) == len(s2) and s2 in s1 + s1:
+    print("ROTATION")
+else:
+    print("NOT ROTATION")

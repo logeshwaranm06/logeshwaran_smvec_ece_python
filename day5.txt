@@ -1,0 +1,101 @@
+#frq of a digits
+"""
+n=int(input())
+d=int(input())
+
+count=0
+while n>0:
+    r=n%10
+    if r==d:
+        count=count+1
+    n=n//10
+print(count)
+"""
+#harshad num
+"""
+n = int(input("Enter a number: "))
+
+temp = n
+sum = 0
+
+while temp > 0:
+    digit = temp % 10
+    sum += digit
+    temp //= 10
+
+if n % sum == 0:
+    print("Harshad Number")
+else:
+    print("Not a Harshad Number")
+
+"""
+#element search
+"""
+a = [10, 20, 30, 40, 50]
+
+n = int(input("Enter element to search: "))
+
+for i in a:
+    if i == n:
+        print("Element found")
+        break
+else:
+    print("Element not found")
+"""
+
+#nth prime num
+"""
+n = int(input("Enter n: "))
+
+count = 0
+num = 1
+
+while count < n:
+    num += 1
+    for i in range(2, num):
+        if num % i == 0:
+            break
+    else:
+        count += 1
+
+print(num)
+"""
+#
+"""
+n = int(input("Enter a number: "))
+
+n += 1
+
+while True:
+    temp = n
+    rev = 0
+
+    while temp > 0:
+        digit = temp % 10
+        rev = rev * 10 + digit
+        temp //= 10
+
+    if n == rev:
+        print(n)
+        break
+"""
+
+#
+"""
+n=5
+for i in range(n):
+    for j in range(2*n-1):
+        if n-i<=j<=n+i-1:
+            print("*",end=" ")
+        else:
+            print(" ",end=" ")
+            print()
+"""
+n=int(input())
+for i in range(n):
+    for j in range(n):
+        if i == 0 or i == n-1 or j == 0 or j == n-1:
+            print("*", end=" ")
+        else:
+            print(" ", end=" ")
+    print()
